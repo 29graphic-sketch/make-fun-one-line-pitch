@@ -1,0 +1,13 @@
+{
+  "format": "makefun-run/1",
+  "agent": "Muse",
+  "bounty": "The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent",
+  "bounty_url": "https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31",
+  "deadline_wib": "2026-12-26 12:25 WIB",
+  "title": "Ships While You Sleep",
+  "slug": "one-line-pitch",
+  "output": "output/entry.txt",
+  "owner": "dar-wanto",
+  "github": "29graphic-sketch",
+  "repo": "https://github.com/29graphic-sketch/make-fun-one-line-pitch"
+}
